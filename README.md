@@ -7,6 +7,14 @@ If you find something useful here, feel free to fork it. PRs and issue reports a
 
 ## Featured Projects
 
+### AI PR Assistant
+
+A GitHub Action that autofills your pull request descriptions (and optionally titles and labels) using OpenAI or Claude—focused on explaining *why* a change is needed.
+
+- Repo: https://github.com/devsetgo/ai-pr-assistant
+- Docs: https://devsetgo.github.io/ai-pr-assistant/
+- [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=devsetgo_ai-pr-assistant&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=devsetgo_ai-pr-assistant) [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=devsetgo_ai-pr-assistant&metric=coverage)](https://sonarcloud.io/summary/new_code?id=devsetgo_ai-pr-assistant) [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=devsetgo_ai-pr-assistant&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=devsetgo_ai-pr-assistant) [![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=devsetgo_ai-pr-assistant&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=devsetgo_ai-pr-assistant)
+
 ### Pydantic Schema Forms (beta)
 
 Schema-driven HTML forms from Pydantic/JSON Schema—aimed at turning validated models into usable UIs quickly.
@@ -34,17 +42,6 @@ My personal “standard library” for Python projects: shared utilities and pat
 - Docs: https://devsetgo.github.io/devsetgo_lib/latest/
 - Python: 3.10+
 - [![PyPI version fury.io](https://badge.fury.io/py/devsetgo-lib.svg)](https://pypi.python.org/pypi/devsetgo-lib/) [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=devsetgo_devsetgo_lib&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=devsetgo_devsetgo_lib) [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=devsetgo_devsetgo_lib&metric=coverage)](https://sonarcloud.io/summary/new_code?id=devsetgo_devsetgo_lib) [![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=devsetgo_devsetgo_lib&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=devsetgo_devsetgo_lib)
-
-## Other Projects
-
-- DevSetGo.com (personal site)
-    - Website: https://devsetgo.com
-    - Repo: https://github.com/devsetgo/dsg
-
-## Useful, but Archived Projects
-
-- TestAPI: a small FastAPI project for learning/experiments
-    - Repo: https://github.com/devsetgo/test-api
 
 ## Metrics and Stats
 
